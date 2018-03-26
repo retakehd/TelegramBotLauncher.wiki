@@ -1,3 +1,4 @@
+![](https://i.imgur.com/TRSq4DX.png)
 Welcome to the TelegramBotLauncher wiki!
 
 This is my small hobby project that I'm doing while learning java and programming in general. I started studying Informatics Games Engineering in Oct. 2017 and fucked up my programming classes. Thats why I thought why not programm something to enhance my skills and keep on practicing 👍 
