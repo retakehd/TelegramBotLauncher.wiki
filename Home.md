@@ -17,3 +17,6 @@ This small programm simply is supposed to aid everyone who would like to have a 
 * Greet new members
     * set the greeting text yourself
 
+# Roadmap
+Too lazy to write this now. Working on commands currently. Planning to do sth like twitter forwards I dunno you'll see.
+
