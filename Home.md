@@ -7,6 +7,7 @@ I'm still learning so bare with me if my code is not readable or badly structure
 
 # What to do with this?
 ![](https://imgur.com/cLybgbj.png)
+
 This small programm simply is supposed to aid everyone who would like to have a TelegramBot for his group/supergroup to help him/her manage spam, new users, commands (still need to do this) and even more. Basically my goal is to make it super easy to set up a working telegram bot.
 
 # Working features:
